@@ -15,10 +15,10 @@ export default function Navbar({ sets, selectedId, onSelect, onToggleTheme, isDa
             </div>
             <div>
               <h1 className="text-lg font-bold text-slate-900 dark:text-slate-100 leading-tight">
-                Design Token Gallery
+                Salon Management Branding
               </h1>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Visual token system explorer
+                Lets Decide Your Style
               </p>
             </div>
           </div>
