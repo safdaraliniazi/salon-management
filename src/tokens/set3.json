@@ -1,0 +1,82 @@
+{
+  "name": "Theme 3",
+  "id": "set3",
+  "colors": {
+    "primary": [
+      { "name": "Black", "value": "#000000", "var": "--primary-black", "usage": "Primary text, headers" },
+      { "name": "White", "value": "#FFFFFF", "var": "--primary-white", "usage": "Light backgrounds, inverse text" }
+    ],
+    "accent": [
+      { "name": "Orange", "value": "#F89C02", "var": "--accent-orange", "usage": "Star ratings, highlights, CTAs" }
+    ],
+    "neutral": [
+      { "name": "White", "value": "#FFFFFF", "var": "--neutral-white" },
+      { "name": "Gray 600", "value": "#E6E6E6", "var": "--neutral-gray-600", "usage": "Borders, dividers" },
+      { "name": "Gray 500", "value": "#B0B0B0", "var": "--neutral-gray-500", "usage": "Disabled state" },
+      { "name": "Gray 400", "value": "#555555", "var": "--neutral-gray-400", "usage": "Secondary text" },
+      { "name": "Black", "value": "#000000", "var": "--neutral-black" }
+    ],
+    "background": [
+      { "name": "Primary", "value": "#FFFFFF", "var": "--bg-primary", "usage": "Main background" },
+      { "name": "Secondary", "value": "#F5F8FE", "var": "--bg-secondary", "usage": "Light blue sections" },
+      { "name": "Tertiary", "value": "#CEE0F6", "var": "--bg-tertiary", "usage": "Footer background" },
+      { "name": "Overlay", "value": "rgba(0,0,0,0.2)", "var": "--bg-overlay", "usage": "Modal overlays" }
+    ]
+  },
+  "typography": {
+    "fontFamilies": {
+      "display": "'Marcellus', serif",
+      "body": "'DM Sans', sans-serif",
+      "accent": "'Montserrat', sans-serif"
+    },
+    "scales": [
+      { "name": "6XL", "size": 72, "weight": 700, "family": "display", "var": "--fs-6xl" },
+      { "name": "5XL", "size": 60, "weight": 700, "family": "display", "var": "--fs-5xl" },
+      { "name": "4XL", "size": 36, "weight": 700, "family": "display", "var": "--fs-4xl" },
+      { "name": "3XL", "size": 30, "weight": 600, "family": "body", "var": "--fs-3xl" },
+      { "name": "2XL", "size": 24, "weight": 600, "family": "body", "var": "--fs-2xl" },
+      { "name": "XL", "size": 20, "weight": 600, "family": "body", "var": "--fs-xl" },
+      { "name": "Large", "size": 18, "weight": 500, "family": "body", "var": "--fs-lg" },
+      { "name": "Base", "size": 16, "weight": 400, "family": "body", "var": "--fs-base" },
+      { "name": "Small", "size": 14, "weight": 400, "family": "body", "var": "--fs-sm" },
+      { "name": "XSmall", "size": 12, "weight": 400, "family": "body", "var": "--fs-xs2" },
+      { "name": "XXSmall", "size": 10, "weight": 400, "family": "body", "var": "--fs-xs" }
+    ],
+    "weights": [
+      { "name": "Regular", "value": 400, "family": "both" },
+      { "name": "Medium", "value": 500, "family": "body" },
+      { "name": "Semibold", "value": 600, "family": "both" },
+      { "name": "Bold", "value": 700, "family": "both" }
+    ]
+  },
+  "gradients": [
+    { "name": "Blue Gradient", "value": "linear-gradient(180deg, #F5F8FE 0%, #CEE0F6 100%)", "usage": "Section backgrounds" },
+    { "name": "Orange Glow", "value": "linear-gradient(135deg, #F89C02 0%, #FFB84D 100%)", "usage": "CTA buttons, highlights" },
+    { "name": "Overlay Dark", "value": "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.4) 100%)", "usage": "Image overlays" }
+  ],
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "20px",
+    "2xl": "24px",
+    "3xl": "32px",
+    "4xl": "40px",
+    "5xl": "48px",
+    "6xl": "64px"
+  },
+  "radius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "12px",
+    "xl": "16px",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px rgba(0,0,0,0.05)",
+    "md": "0 4px 6px rgba(0,0,0,0.1)",
+    "lg": "0 10px 15px rgba(0,0,0,0.1)",
+    "xl": "0 20px 25px rgba(0,0,0,0.15)"
+  }
+}

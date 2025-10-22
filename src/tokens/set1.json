@@ -1,0 +1,66 @@
+{
+  "name": "Theme 1",
+  "id": "set1",
+  "colors": {
+    "primary": [
+      { "name": "Primary Pink", "value": "#FF008A", "var": "--primary-pink", "usage": "Main brand color, CTAs, links" },
+      { "name": "Primary Dark", "value": "#242B3A", "var": "--primary-dark", "usage": "Text, dark backgrounds" },
+      { "name": "Primary Blue", "value": "#282B8B", "var": "--primary-blue", "usage": "Headers, secondary actions" }
+    ],
+    "accent": [
+      { "name": "Accent Yellow", "value": "#FFC107", "var": "--accent-yellow", "usage": "Highlights, warnings" },
+      { "name": "Accent Purple", "value": "#5625E8", "var": "--accent-purple", "usage": "Decorative accents" }
+    ],
+    "neutral": [
+      { "name": "Neutral 100", "value": "#f8f9fa", "var": "--neutral-100" },
+      { "name": "Neutral 200", "value": "#f1f3f5", "var": "--neutral-200" },
+      { "name": "Neutral 300", "value": "#e9ecef", "var": "--neutral-300" },
+      { "name": "Neutral 400", "value": "#dee2e6", "var": "--neutral-400" },
+      { "name": "Neutral 500", "value": "#ced4da", "var": "--neutral-500" },
+      { "name": "Neutral 600", "value": "#adb5bd", "var": "--neutral-600" },
+      { "name": "Neutral 700", "value": "#868e96", "var": "--neutral-700" },
+      { "name": "Neutral 800", "value": "#495057", "var": "--neutral-800" },
+      { "name": "Neutral 900", "value": "#212529", "var": "--neutral-900" }
+    ]
+  },
+  "typography": {
+    "fontFamilies": {
+      "display": "'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial",
+      "body": "'Quicksand', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial"
+    },
+    "scales": [
+      { "name": "Hero", "size": 52, "weight": 700, "family": "display", "var": "--fs-hero" },
+      { "name": "XXL", "size": 32, "weight": 600, "family": "display", "var": "--fs-xxl" },
+      { "name": "XL", "size": 24, "weight": 600, "family": "body", "var": "--fs-xl" },
+      { "name": "Large", "size": 18, "weight": 500, "family": "body", "var": "--fs-lg" },
+      { "name": "Body", "size": 16, "weight": 400, "family": "body", "var": "--fs-md" },
+      { "name": "Small", "size": 14, "weight": 400, "family": "body", "var": "--fs-sm" },
+      { "name": "XSmall", "size": 12, "weight": 400, "family": "body", "var": "--fs-xs" },
+      { "name": "XXSmall", "size": 10, "weight": 400, "family": "body", "var": "--fs-xxs" }
+    ],
+    "weights": [
+      { "name": "Regular", "value": 400, "family": "both" },
+      { "name": "Medium", "value": 500, "family": "body" },
+      { "name": "Semibold", "value": 600, "family": "both" },
+      { "name": "Bold", "value": 700, "family": "display" }
+    ]
+  },
+  "gradients": [
+    { "name": "Pink → Purple", "value": "linear-gradient(90deg, #FF008A 0%, #5625E8 100%)", "usage": "Hero backgrounds, CTAs" },
+    { "name": "Blue → Dark", "value": "linear-gradient(90deg, #282B8B 0%, #242B3A 100%)", "usage": "Headers, bold sections" },
+    { "name": "Sunset Glow", "value": "linear-gradient(135deg, #FFC107 0%, #FF008A 100%)", "usage": "Warm accents" }
+  ],
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "18px",
+    "xl": "24px",
+    "xxl": "36px"
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "14px"
+  }
+}

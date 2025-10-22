@@ -1,0 +1,65 @@
+{
+  "name": "Theme 2",
+  "id": "set2",
+  "colors": {
+    "primary": [
+      { "name": "Ocean Deep", "value": "#06283D", "var": "--ocean-deep", "usage": "Dark backgrounds, text" },
+      { "name": "Wave Blue", "value": "#2563eb", "var": "--wave-blue", "usage": "Primary actions" },
+      { "name": "Sky Blue", "value": "#38bdf8", "var": "--sky-blue", "usage": "Links, highlights" }
+    ],
+    "accent": [
+      { "name": "Teal", "value": "#06b6d4", "var": "--accent-teal", "usage": "Secondary accents" },
+      { "name": "Coral", "value": "#fb7185", "var": "--accent-coral", "usage": "Warm contrast" }
+    ],
+    "neutral": [
+      { "name": "Neutral 100", "value": "#f0f9ff", "var": "--neutral-100" },
+      { "name": "Neutral 200", "value": "#e0f2fe", "var": "--neutral-200" },
+      { "name": "Neutral 300", "value": "#bae6fd", "var": "--neutral-300" },
+      { "name": "Neutral 400", "value": "#7dd3fc", "var": "--neutral-400" },
+      { "name": "Neutral 500", "value": "#38bdf8", "var": "--neutral-500" },
+      { "name": "Neutral 600", "value": "#0ea5e9", "var": "--neutral-600" },
+      { "name": "Neutral 700", "value": "#0284c7", "var": "--neutral-700" },
+      { "name": "Neutral 800", "value": "#0369a1", "var": "--neutral-800" },
+      { "name": "Neutral 900", "value": "#0c4a6e", "var": "--neutral-900" }
+    ]
+  },
+  "typography": {
+    "fontFamilies": {
+      "display": "'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial",
+      "body": "'Quicksand', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial"
+    },
+    "scales": [
+      { "name": "Hero", "size": 48, "weight": 700, "family": "display", "var": "--fs-hero" },
+      { "name": "XXL", "size": 34, "weight": 600, "family": "display", "var": "--fs-xxl" },
+      { "name": "XL", "size": 26, "weight": 600, "family": "body", "var": "--fs-xl" },
+      { "name": "Large", "size": 20, "weight": 500, "family": "body", "var": "--fs-lg" },
+      { "name": "Body", "size": 15, "weight": 400, "family": "body", "var": "--fs-md" },
+      { "name": "Small", "size": 13, "weight": 400, "family": "body", "var": "--fs-sm" },
+      { "name": "XSmall", "size": 11, "weight": 400, "family": "body", "var": "--fs-xs" }
+    ],
+    "weights": [
+      { "name": "Regular", "value": 400, "family": "both" },
+      { "name": "Medium", "value": 500, "family": "body" },
+      { "name": "Semibold", "value": 600, "family": "both" },
+      { "name": "Bold", "value": 700, "family": "display" }
+    ]
+  },
+  "gradients": [
+    { "name": "Ocean Wave", "value": "linear-gradient(90deg, #2563eb 0%, #06b6d4 100%)", "usage": "Cool backgrounds" },
+    { "name": "Deep Sea", "value": "linear-gradient(135deg, #06283D 0%, #0284c7 100%)", "usage": "Dark sections" },
+    { "name": "Sky Horizon", "value": "linear-gradient(180deg, #38bdf8 0%, #e0f2fe 100%)", "usage": "Light backgrounds" }
+  ],
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "xxl": "32px"
+  },
+  "radius": {
+    "sm": "6px",
+    "md": "10px",
+    "lg": "12px"
+  }
+}
